@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../hmis-lite"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "version-script"
+	}
+}
