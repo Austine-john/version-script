@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiberbu Backend Version Report</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f7fa; color: #333; padding: 2rem; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { color: #0270bd; margin-bottom: 0.5rem; }
+        .subtitle { color: #666; margin-bottom: 2rem; }
+        .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .card { background: white; border-radius: 8px; padding: 1.5rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .card h3 { font-size: 0.85rem; text-transform: uppercase; color: #666; margin-bottom: 0.5rem; }
+        .card .number { font-size: 2rem; font-weight: bold; }
+        .card.ok .number { color: #22c55e; }
+        .card.mismatch .number { color: #f59e0b; }
+        .card.error .number { color: #ef4444; }
+        .card.total .number { color: #0270bd; }
+        .section { background: white; border-radius: 8px; padding: 1.5rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 1.5rem; }
+        .section h2 { margin-bottom: 1rem; font-size: 1.1rem; }
+        .section h2.mismatch { color: #f59e0b; }
+        .section h2.error { color: #ef4444; }
+        .section h2.ok { color: #22c55e; }
+        table { width: 100%; border-collapse: collapse; }
+        th { text-align: left; padding: 0.75rem; background: #f8fafc; border-bottom: 2px solid #e2e8f0; font-size: 0.8rem; text-transform: uppercase; color: #666; }
+        td { padding: 0.75rem; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
+        tr:hover td { background: #f8fafc; }
+        .badge { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600; }
+        .badge-ok { background: #dcfce7; color: #166534; }
+        .badge-mismatch { background: #fef3c7; color: #92400e; }
+        .badge-error { background: #fee2e2; color: #991b1b; }
+        .domain-link { color: #0270bd; text-decoration: none; }
+        .domain-link:hover { text-decoration: underline; }
+        .meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding: 1rem; background: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .meta span { font-size: 0.85rem; color: #666; }
+        .expected { font-weight: 600; color: #0270bd; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Tiberbu Backend Version Report</h1>
+        <p class="subtitle">Backend app version check via hmis.hmis.utilities.utils.get_app_version</p>
+
+        <div class="meta">
+            <span>Generated: <strong>2026-07-06 19:06:26 UTC</strong></span>
+            <span>Expected Version: <span class="expected">V1.3</span></span>
+        </div>
+
+        <div class="summary">
+            <div class="card total">
+                <h3>Total Domains</h3>
+                <div class="number">91</div>
+            </div>
+            <div class="card ok">
+                <h3>On Version</h3>
+                <div class="number">13</div>
+            </div>
+            <div class="card mismatch">
+                <h3>Mismatched</h3>
+                <div class="number">76</div>
+            </div>
+            <div class="card error">
+                <h3>Errors</h3>
+                <div class="number">2</div>
+            </div>
+        </div>
+        <div class="section">
+            <h2 class="mismatch">Version Mismatch (Needs Manual Review)</h2>
+            <table>
+                <thead>
+                    <tr><th>Domain</th><th>Backend</th><th>Version</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a class="domain-link" href="https://baringo-dr.tiberbu.health" target="_blank">baringo-dr.tiberbu.health</a></td>
+                        <td>baringo-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://baringo.tiberbu.health" target="_blank">baringo.tiberbu.health</a></td>
+                        <td>baringo.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://bomet-dr.tiberbu.health" target="_blank">bomet-dr.tiberbu.health</a></td>
+                        <td>bomet-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://bomet.tiberbu.health" target="_blank">bomet.tiberbu.health</a></td>
+                        <td>bomet.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://bungoma-dr.tiberbu.health" target="_blank">bungoma-dr.tiberbu.health</a></td>
+                        <td>bungoma-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://bungoma.tiberbu.health" target="_blank">bungoma.tiberbu.health</a></td>
+                        <td>bungoma.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://busia-dr.tiberbu.health" target="_blank">busia-dr.tiberbu.health</a></td>
+                        <td>busia-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://busia.tiberbu.health" target="_blank">busia.tiberbu.health</a></td>
+                        <td>busia.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://garissa-dr.tiberbu.health" target="_blank">garissa-dr.tiberbu.health</a></td>
+                        <td>garissa-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://garissa.tiberbu.health" target="_blank">garissa.tiberbu.health</a></td>
+                        <td>garissa.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://hmis-uat.tiberbu.health" target="_blank">hmis-uat.tiberbu.health</a></td>
+                        <td>hmis-uat.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://isiolo-dr.tiberbu.health" target="_blank">isiolo-dr.tiberbu.health</a></td>
+                        <td>isiolo-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://isiolo.tiberbu.health" target="_blank">isiolo.tiberbu.health</a></td>
+                        <td>isiolo.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kajiado-dr.tiberbu.health" target="_blank">kajiado-dr.tiberbu.health</a></td>
+                        <td>kajiado-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kajiado.tiberbu.health" target="_blank">kajiado.tiberbu.health</a></td>
+                        <td>kajiado.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kakamega-dr.tiberbu.health" target="_blank">kakamega-dr.tiberbu.health</a></td>
+                        <td>kakamega-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kakamega.tiberbu.health" target="_blank">kakamega.tiberbu.health</a></td>
+                        <td>kakamega.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kericho-dr.tiberbu.health" target="_blank">kericho-dr.tiberbu.health</a></td>
+                        <td>kericho-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kericho.tiberbu.health" target="_blank">kericho.tiberbu.health</a></td>
+                        <td>kericho.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kiambu-dr.tiberbu.health" target="_blank">kiambu-dr.tiberbu.health</a></td>
+                        <td>kiambu-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kiambu.tiberbu.health" target="_blank">kiambu.tiberbu.health</a></td>
+                        <td>kiambu.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kisii-dr.tiberbu.health" target="_blank">kisii-dr.tiberbu.health</a></td>
+                        <td>kisii-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kisii.tiberbu.health" target="_blank">kisii.tiberbu.health</a></td>
+                        <td>kisii.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kisumu-dr.tiberbu.health" target="_blank">kisumu-dr.tiberbu.health</a></td>
+                        <td>kisumu-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kisumu.tiberbu.health" target="_blank">kisumu.tiberbu.health</a></td>
+                        <td>kisumu.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kitui-dr.tiberbu.health" target="_blank">kitui-dr.tiberbu.health</a></td>
+                        <td>kitui-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kitui.tiberbu.health" target="_blank">kitui.tiberbu.health</a></td>
+                        <td>kitui.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kwale-dr.tiberbu.health" target="_blank">kwale-dr.tiberbu.health</a></td>
+                        <td>kwale-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kwale.tiberbu.health" target="_blank">kwale.tiberbu.health</a></td>
+                        <td>kwale.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://laikipia-dr.tiberbu.health" target="_blank">laikipia-dr.tiberbu.health</a></td>
+                        <td>laikipia-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://laikipia.tiberbu.health" target="_blank">laikipia.tiberbu.health</a></td>
+                        <td>laikipia.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://lamu-dr.tiberbu.health" target="_blank">lamu-dr.tiberbu.health</a></td>
+                        <td>lamu-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://lamu.tiberbu.health" target="_blank">lamu.tiberbu.health</a></td>
+                        <td>lamu.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://machakos-dr.tiberbu.health" target="_blank">machakos-dr.tiberbu.health</a></td>
+                        <td>machakos-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://machakos.tiberbu.health" target="_blank">machakos.tiberbu.health</a></td>
+                        <td>machakos.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://makueni-dr.tiberbu.health" target="_blank">makueni-dr.tiberbu.health</a></td>
+                        <td>makueni-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://makueni.tiberbu.health" target="_blank">makueni.tiberbu.health</a></td>
+                        <td>makueni.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://mandera-dr.tiberbu.health" target="_blank">mandera-dr.tiberbu.health</a></td>
+                        <td>mandera-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://mandera.tiberbu.health" target="_blank">mandera.tiberbu.health</a></td>
+                        <td>mandera.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://marsabit-dr.tiberbu.health" target="_blank">marsabit-dr.tiberbu.health</a></td>
+                        <td>marsabit-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://marsabit.tiberbu.health" target="_blank">marsabit.tiberbu.health</a></td>
+                        <td>marsabit.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://meru-dr.tiberbu.health" target="_blank">meru-dr.tiberbu.health</a></td>
+                        <td>meru-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://meru.tiberbu.health" target="_blank">meru.tiberbu.health</a></td>
+                        <td>meru.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://migori-dr.tiberbu.health" target="_blank">migori-dr.tiberbu.health</a></td>
+                        <td>migori-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://migori.tiberbu.health" target="_blank">migori.tiberbu.health</a></td>
+                        <td>migori.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://mombasa-uat.tiberbu.health" target="_blank">mombasa-uat.tiberbu.health</a></td>
+                        <td>mombasa-uat.tiberbu.app</td>
+                        <td>V1.4</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nakuru-dr.tiberbu.health" target="_blank">nakuru-dr.tiberbu.health</a></td>
+                        <td>nakuru-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nakuru.tiberbu.health" target="_blank">nakuru.tiberbu.health</a></td>
+                        <td>nakuru.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://narok-dr.tiberbu.health" target="_blank">narok-dr.tiberbu.health</a></td>
+                        <td>narok-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://narok.tiberbu.health" target="_blank">narok.tiberbu.health</a></td>
+                        <td>narok.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nyamira-dr.tiberbu.health" target="_blank">nyamira-dr.tiberbu.health</a></td>
+                        <td>nyamira-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nyamira.tiberbu.health" target="_blank">nyamira.tiberbu.health</a></td>
+                        <td>nyamira.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nyandarua-dr.tiberbu.health" target="_blank">nyandarua-dr.tiberbu.health</a></td>
+                        <td>nyandarua-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nyandarua.tiberbu.health" target="_blank">nyandarua.tiberbu.health</a></td>
+                        <td>nyandarua.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nyeri-dr.tiberbu.health" target="_blank">nyeri-dr.tiberbu.health</a></td>
+                        <td>nyeri-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nyeri.tiberbu.health" target="_blank">nyeri.tiberbu.health</a></td>
+                        <td>nyeri.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://reliable.careverse.health" target="_blank">reliable.careverse.health</a></td>
+                        <td>reliable.careverse.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://samburu-dr.tiberbu.health" target="_blank">samburu-dr.tiberbu.health</a></td>
+                        <td>samburu-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://samburu.tiberbu.health" target="_blank">samburu.tiberbu.health</a></td>
+                        <td>samburu.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://taita-taveta-dr.tiberbu.health" target="_blank">taita-taveta-dr.tiberbu.health</a></td>
+                        <td>taita-taveta-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://taita-taveta.tiberbu.health" target="_blank">taita-taveta.tiberbu.health</a></td>
+                        <td>taita-taveta.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://tana-river-dr.tiberbu.health" target="_blank">tana-river-dr.tiberbu.health</a></td>
+                        <td>tana-river-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://tana-river.tiberbu.health" target="_blank">tana-river.tiberbu.health</a></td>
+                        <td>tana-river.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://tharaka-nithi-dr.tiberbu.health" target="_blank">tharaka-nithi-dr.tiberbu.health</a></td>
+                        <td>tharaka-nithi-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://tharaka-nithi.tiberbu.health" target="_blank">tharaka-nithi.tiberbu.health</a></td>
+                        <td>tharaka-nithi.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://training.tiberbu.health" target="_blank">training.tiberbu.health</a></td>
+                        <td>training.tiberbu.app</td>
+                        <td>V1.4</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://trans-nzoia-dr.tiberbu.health" target="_blank">trans-nzoia-dr.tiberbu.health</a></td>
+                        <td>trans-nzoia-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://trans-nzoia.tiberbu.health" target="_blank">trans-nzoia.tiberbu.health</a></td>
+                        <td>trans-nzoia.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://uasin-gishu-dr.tiberbu.health" target="_blank">uasin-gishu-dr.tiberbu.health</a></td>
+                        <td>uasin-gishu-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://uasin-gishu.tiberbu.health" target="_blank">uasin-gishu.tiberbu.health</a></td>
+                        <td>uasin-gishu.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://vihiga-dr.tiberbu.health" target="_blank">vihiga-dr.tiberbu.health</a></td>
+                        <td>vihiga-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://vihiga.tiberbu.health" target="_blank">vihiga.tiberbu.health</a></td>
+                        <td>vihiga.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://wajir-dr.tiberbu.health" target="_blank">wajir-dr.tiberbu.health</a></td>
+                        <td>wajir-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://wajir.tiberbu.health" target="_blank">wajir.tiberbu.health</a></td>
+                        <td>wajir.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://west-pokot-dr.tiberbu.health" target="_blank">west-pokot-dr.tiberbu.health</a></td>
+                        <td>west-pokot-dr.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://west-pokot.tiberbu.health" target="_blank">west-pokot.tiberbu.health</a></td>
+                        <td>west-pokot.tiberbu.app</td>
+                        <td>(empty)</td>
+                        <td><span class="badge badge-mismatch">Mismatch</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="section">
+            <h2 class="error">Errors (Could Not Check)</h2>
+            <table>
+                <thead>
+                    <tr><th>Domain</th><th>Backend</th><th>Error</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a class="domain-link" href="https://hmis-private.tiberbu.health" target="_blank">hmis-private.tiberbu.health</a></td>
+                        <td>hmis-private.tiberbu.app</td>
+                        <td>The read operation timed out</td>
+                        <td><span class="badge badge-error">Error</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kirinyaga-dr.tiberbu.health" target="_blank">kirinyaga-dr.tiberbu.health</a></td>
+                        <td>kirinyaga-dr.tiberbu.app</td>
+                        <td><urlopen error [Errno -2] Name or service not known></td>
+                        <td><span class="badge badge-error">Error</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="section">
+            <h2 class="ok">Domains On Correct Version</h2>
+            <table>
+                <thead>
+                    <tr><th>Domain</th><th>Backend</th><th>Version</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a class="domain-link" href="https://elgeyo-marakwet-dr.tiberbu.health" target="_blank">elgeyo-marakwet-dr.tiberbu.health</a></td>
+                        <td>elgeyo-marakwet-dr.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://elgeyo-marakwet.tiberbu.health" target="_blank">elgeyo-marakwet.tiberbu.health</a></td>
+                        <td>elgeyo-marakwet.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://embu-dr.tiberbu.health" target="_blank">embu-dr.tiberbu.health</a></td>
+                        <td>embu-dr.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://embu.tiberbu.health" target="_blank">embu.tiberbu.health</a></td>
+                        <td>embu.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://kirinyaga.tiberbu.health" target="_blank">kirinyaga.tiberbu.health</a></td>
+                        <td>kirinyaga.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://mombasa-dr.tiberbu.health" target="_blank">mombasa-dr.tiberbu.health</a></td>
+                        <td>mombasa-dr.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://mombasa.tiberbu.health" target="_blank">mombasa.tiberbu.health</a></td>
+                        <td>mombasa.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nairobi-dr.tiberbu.health" target="_blank">nairobi-dr.tiberbu.health</a></td>
+                        <td>nairobi-dr.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nairobi.tiberbu.health" target="_blank">nairobi.tiberbu.health</a></td>
+                        <td>nairobi.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nandi-dr.tiberbu.health" target="_blank">nandi-dr.tiberbu.health</a></td>
+                        <td>nandi-dr.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://nandi.tiberbu.health" target="_blank">nandi.tiberbu.health</a></td>
+                        <td>nandi.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://turkana-dr.tiberbu.health" target="_blank">turkana-dr.tiberbu.health</a></td>
+                        <td>turkana-dr.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                    <tr>
+                        <td><a class="domain-link" href="https://turkana.tiberbu.health" target="_blank">turkana.tiberbu.health</a></td>
+                        <td>turkana.tiberbu.app</td>
+                        <td>V1.3</td>
+                        <td><span class="badge badge-ok">OK</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
