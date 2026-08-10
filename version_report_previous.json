@@ -1,0 +1,917 @@
+{
+  "timestamp": "2026-08-10T19:06:20.734520+00:00",
+  "expected_version": "1.0.1457",
+  "duration_seconds": 57.503536,
+  "results": {
+    "baringo-dr.tiberbu.health": {
+      "domain": "baringo-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "baringo.tiberbu.health": {
+      "domain": "baringo.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "bomet-dr.tiberbu.health": {
+      "domain": "bomet-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "bomet.tiberbu.health": {
+      "domain": "bomet.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "bungoma-dr.tiberbu.health": {
+      "domain": "bungoma-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "bungoma.tiberbu.health": {
+      "domain": "bungoma.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "busia-dr.tiberbu.health": {
+      "domain": "busia-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "busia.tiberbu.health": {
+      "domain": "busia.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "elgeyo-marakwet-dr.tiberbu.health": {
+      "domain": "elgeyo-marakwet-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "elgeyo-marakwet.tiberbu.health": {
+      "domain": "elgeyo-marakwet.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "embu-dr.tiberbu.health": {
+      "domain": "embu-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "embu.tiberbu.health": {
+      "domain": "embu.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "garissa-dr.tiberbu.health": {
+      "domain": "garissa-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "garissa.tiberbu.health": {
+      "domain": "garissa.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "hmis-private.tiberbu.health": {
+      "domain": "hmis-private.tiberbu.health",
+      "version": null,
+      "buildDate": null,
+      "buildTimestamp": null,
+      "branch": null,
+      "commit": null,
+      "error": "The read operation timed out",
+      "error_category": "Timeout (transient)"
+    },
+    "hmis-uat.tiberbu.health": {
+      "domain": "hmis-uat.tiberbu.health",
+      "version": "1.0.1475",
+      "buildDate": "2026-08-10T11:32:56Z",
+      "buildTimestamp": 1786361576,
+      "branch": "mombasa",
+      "commit": "064d3c2f",
+      "error": null,
+      "error_category": null
+    },
+    "isiolo-dr.tiberbu.health": {
+      "domain": "isiolo-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "isiolo.tiberbu.health": {
+      "domain": "isiolo.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kajiado-dr.tiberbu.health": {
+      "domain": "kajiado-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kajiado.tiberbu.health": {
+      "domain": "kajiado.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kakamega-dr.tiberbu.health": {
+      "domain": "kakamega-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kakamega.tiberbu.health": {
+      "domain": "kakamega.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kericho-dr.tiberbu.health": {
+      "domain": "kericho-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kericho.tiberbu.health": {
+      "domain": "kericho.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kiambu-dr.tiberbu.health": {
+      "domain": "kiambu-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kiambu.tiberbu.health": {
+      "domain": "kiambu.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kirinyaga-dr.tiberbu.health": {
+      "domain": "kirinyaga-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kirinyaga.tiberbu.health": {
+      "domain": "kirinyaga.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kisii-dr.tiberbu.health": {
+      "domain": "kisii-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kisii.tiberbu.health": {
+      "domain": "kisii.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kisumu-dr.tiberbu.health": {
+      "domain": "kisumu-dr.tiberbu.health",
+      "version": "1.0.1400",
+      "buildDate": "2026-06-30T14:29:24Z",
+      "buildTimestamp": 1782829764,
+      "branch": "mombasa",
+      "commit": "b2cbd7aa",
+      "error": null,
+      "error_category": null
+    },
+    "kisumu.tiberbu.health": {
+      "domain": "kisumu.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kitui-dr.tiberbu.health": {
+      "domain": "kitui-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kitui.tiberbu.health": {
+      "domain": "kitui.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kwale-dr.tiberbu.health": {
+      "domain": "kwale-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "kwale.tiberbu.health": {
+      "domain": "kwale.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "laikipia-dr.tiberbu.health": {
+      "domain": "laikipia-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "laikipia.tiberbu.health": {
+      "domain": "laikipia.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "lamu-dr.tiberbu.health": {
+      "domain": "lamu-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "lamu.tiberbu.health": {
+      "domain": "lamu.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "machakos-dr.tiberbu.health": {
+      "domain": "machakos-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "machakos.tiberbu.health": {
+      "domain": "machakos.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "makueni-dr.tiberbu.health": {
+      "domain": "makueni-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "makueni.tiberbu.health": {
+      "domain": "makueni.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "mandera-dr.tiberbu.health": {
+      "domain": "mandera-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "mandera.tiberbu.health": {
+      "domain": "mandera.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "marsabit-dr.tiberbu.health": {
+      "domain": "marsabit-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "marsabit.tiberbu.health": {
+      "domain": "marsabit.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "meru-dr.tiberbu.health": {
+      "domain": "meru-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "meru.tiberbu.health": {
+      "domain": "meru.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "migori-dr.tiberbu.health": {
+      "domain": "migori-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "migori.tiberbu.health": {
+      "domain": "migori.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "mombasa-dr.tiberbu.health": {
+      "domain": "mombasa-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "mombasa-uat.tiberbu.health": {
+      "domain": "mombasa-uat.tiberbu.health",
+      "version": "1.0.1473",
+      "buildDate": "2026-08-10T10:25:56Z",
+      "buildTimestamp": 1786357556,
+      "branch": "hmis-uat",
+      "commit": "a2387b0b",
+      "error": null,
+      "error_category": null
+    },
+    "mombasa.tiberbu.health": {
+      "domain": "mombasa.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nairobi-dr.tiberbu.health": {
+      "domain": "nairobi-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nairobi.tiberbu.health": {
+      "domain": "nairobi.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nakuru-dr.tiberbu.health": {
+      "domain": "nakuru-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nakuru.tiberbu.health": {
+      "domain": "nakuru.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nandi-dr.tiberbu.health": {
+      "domain": "nandi-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nandi.tiberbu.health": {
+      "domain": "nandi.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "narok-dr.tiberbu.health": {
+      "domain": "narok-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "narok.tiberbu.health": {
+      "domain": "narok.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nyamira-dr.tiberbu.health": {
+      "domain": "nyamira-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nyamira.tiberbu.health": {
+      "domain": "nyamira.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nyandarua-dr.tiberbu.health": {
+      "domain": "nyandarua-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nyandarua.tiberbu.health": {
+      "domain": "nyandarua.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nyeri-dr.tiberbu.health": {
+      "domain": "nyeri-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "nyeri.tiberbu.health": {
+      "domain": "nyeri.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "reliable.careverse.health": {
+      "domain": "reliable.careverse.health",
+      "version": "1.0.1411",
+      "buildDate": "2026-07-06T18:08:52Z",
+      "buildTimestamp": 1783361332,
+      "branch": "hmis-uat",
+      "commit": "a6dc3275",
+      "error": null,
+      "error_category": null
+    },
+    "samburu-dr.tiberbu.health": {
+      "domain": "samburu-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "samburu.tiberbu.health": {
+      "domain": "samburu.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "taita-taveta-dr.tiberbu.health": {
+      "domain": "taita-taveta-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "taita-taveta.tiberbu.health": {
+      "domain": "taita-taveta.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "tana-river-dr.tiberbu.health": {
+      "domain": "tana-river-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "tana-river.tiberbu.health": {
+      "domain": "tana-river.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "tharaka-nithi-dr.tiberbu.health": {
+      "domain": "tharaka-nithi-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "tharaka-nithi.tiberbu.health": {
+      "domain": "tharaka-nithi.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "training.tiberbu.health": {
+      "domain": "training.tiberbu.health",
+      "version": "1.0.1473",
+      "buildDate": "2026-08-10T10:25:56Z",
+      "buildTimestamp": 1786357556,
+      "branch": "hmis-uat",
+      "commit": "a2387b0b",
+      "error": null,
+      "error_category": null
+    },
+    "trans-nzoia-dr.tiberbu.health": {
+      "domain": "trans-nzoia-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "trans-nzoia.tiberbu.health": {
+      "domain": "trans-nzoia.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "turkana-dr.tiberbu.health": {
+      "domain": "turkana-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "turkana.tiberbu.health": {
+      "domain": "turkana.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "uasin-gishu-dr.tiberbu.health": {
+      "domain": "uasin-gishu-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "uasin-gishu.tiberbu.health": {
+      "domain": "uasin-gishu.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "vihiga-dr.tiberbu.health": {
+      "domain": "vihiga-dr.tiberbu.health",
+      "version": null,
+      "buildDate": null,
+      "buildTimestamp": null,
+      "branch": null,
+      "commit": null,
+      "error": "HTTP Error 526: <none>",
+      "error_category": "HTTP 526: <none>"
+    },
+    "vihiga.tiberbu.health": {
+      "domain": "vihiga.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "wajir-dr.tiberbu.health": {
+      "domain": "wajir-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "wajir.tiberbu.health": {
+      "domain": "wajir.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "west-pokot-dr.tiberbu.health": {
+      "domain": "west-pokot-dr.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    },
+    "west-pokot.tiberbu.health": {
+      "domain": "west-pokot.tiberbu.health",
+      "version": "1.0.1457",
+      "buildDate": "2026-08-04T20:19:47Z",
+      "buildTimestamp": 1785874787,
+      "branch": "mombasa",
+      "commit": "2cfdc7ab",
+      "error": null,
+      "error_category": null
+    }
+  }
+}
